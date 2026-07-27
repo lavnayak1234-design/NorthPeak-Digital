@@ -1,0 +1,48 @@
+:root {
+  /* Color Palette */
+  --bg-color: #070707;
+  --bg-secondary: #0d0d0d;
+  --card-bg: #111111;
+  --card-bg-hover: #161616;
+  --text-primary: #FFFFFF;
+  --text-secondary: #BDBDBD;
+  --text-muted: #71717A;
+  
+  --accent-primary: #3B82F6;
+  --accent-primary-hover: #2563EB;
+  --accent-primary-glow: rgba(59, 130, 246, 0.25);
+  
+  --accent-secondary: #14B8A6;
+  --accent-secondary-glow: rgba(20, 184, 166, 0.25);
+  
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-color-hover: rgba(59, 130, 246, 0.4);
+  
+  /* Typography */
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Spacing & Layout */
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-full: 9999px;
+  
+  --container-max-width: 1240px;
+  --section-padding-desktop: 100px 24px;
+  --section-padding-mobile: 60px 16px;
+  
+  /* Shadows & Effects */
+  --shadow-soft: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+  --shadow-card: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 35px rgba(59, 130, 246, 0.2);
+  
+  --glass-bg: rgba(17, 17, 17, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-backdrop: blur(16px);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
